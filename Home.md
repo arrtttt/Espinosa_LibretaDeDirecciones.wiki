@@ -1,6 +1,10 @@
 # **AdressBook**
 
 Este repositorio cuenta con la adición de un proyecto universitario llamado "AdressBook", una aplicación de consola programada en Java destinada a almacenar contactos con varios de sus datos.
+
+LA APLICACIÓN TIENE VARIAS MEJORAS PENDIENTES, COMO QUE NO SE TENGA QUE SALIR PARA GUARDAR LOS CAMBIOS, COSA QUE NO LOGRE DARLE SOLUCIÓN HASTA EL MOMENTO. 
+CODIGO 100% DE MI INVENTIVA, 0% INTELIGENCIA ARTIFICIAL NI COPIAS DE OTROS CODIGOS.
+
 ![image](https://github.com/arrtttt/LibretaDeDirecciones/assets/100862795/79eef7bf-2cee-421d-a960-f70f9fdac5ad)
 
 La aplicación funciona a través de entradas que el usuario da, y almacena los datos en un archivo con extensión .csv accesible desde Excel.
